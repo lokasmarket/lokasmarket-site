@@ -1,115 +1,35 @@
 <!doctype html>
-<html dir="rtl" lang="ar">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>لوكاس ماركت برو | برنامج إدارة المحلات والسوبر ماركت</title>
-<meta name="description" content="لوكاس ماركت برو من شركة حجاج للبرمجيات: برنامج إدارة المحلات والسوبر ماركت. كاشير، مخزون، مشتريات، حسابات عملاء وموردين، تقارير ونسخ احتياطي.">
-<style>
-:root{--ink:#0e1420;--ink2:#182234;--amber:#f5b301;--line:rgba(255,255,255,.10);--muted:#a9b4c6}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Noto Sans Arabic',system-ui,Segoe UI,Tahoma,sans-serif;background:var(--ink);color:#fff;line-height:1.8}
-.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
-header{border-bottom:1px solid var(--line);background:linear-gradient(180deg,#0e1420,#111a29)}
-.nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0;gap:16px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:20px}
-.logo{width:42px;height:42px;border-radius:11px;background:var(--amber);color:#111;display:grid;place-items:center;font-weight:900;font-size:18px}
-.nav a{color:var(--muted);text-decoration:none;font-size:15px;margin-inline-start:18px}
-.hero{padding:74px 0 60px;background:radial-gradient(900px 380px at 80% -10%,rgba(245,179,1,.16),transparent 60%)}
-.hero h1{font-size:clamp(30px,5vw,50px);line-height:1.3;font-weight:900}
-.hero h1 span{color:var(--amber)}
-.hero p{color:var(--muted);font-size:clamp(16px,2.2vw,20px);max-width:660px;margin-top:20px}
-.cta{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}
-.btn{display:inline-block;padding:15px 28px;border-radius:12px;font-weight:800;text-decoration:none;font-size:17px}
-.btn.primary{background:var(--amber);color:#12181f}
-.btn.ghost{border:1px solid var(--line);color:#fff}
-section{padding:64px 0;border-top:1px solid var(--line)}
-h2{font-size:clamp(24px,3.4vw,34px);margin-bottom:14px}
-.sub{color:var(--muted);margin-bottom:34px;max-width:680px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
-.card{background:var(--ink2);border:1px solid var(--line);border-radius:14px;padding:22px}
-.card h3{font-size:18px;margin-bottom:8px;color:var(--amber)}
-.card p{color:var(--muted);font-size:15px}
-.steps{counter-reset:s;display:grid;gap:14px}
-.step{background:var(--ink2);border:1px solid var(--line);border-radius:14px;padding:20px 22px;display:flex;gap:16px;align-items:flex-start}
-.step b{color:var(--amber);font-size:22px;line-height:1}
-.step p{color:var(--muted);font-size:15px}
-footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-size:14px}
-.note{background:rgba(245,179,1,.10);border:1px solid rgba(245,179,1,.35);border-radius:12px;padding:16px 18px;color:#f0d79a;font-size:15px;margin-top:26px}
-</style>
+<title>دليل استخدام LOKA’S MarketPro — الإصدار 0.58.3</title>
+<meta name="description" content="دليل استخدام LOKA’S MarketPro 0.58.3 كامل على الموقع بالصور: الكاشير، الورديات والخزينة، المخزون، المشتريات، المصروفات، التقارير والنسخ الاحتياطي.">
+<meta property="og:title" content="دليل استخدام LOKA’S MarketPro — الإصدار 0.58.3">
+<meta property="og:description" content="دليل استخدام LOKA’S MarketPro 0.58.3 كامل على الموقع بالصور: الكاشير، الورديات والخزينة، المخزون، المشتريات، المصروفات، التقارير والنسخ الاحتياطي.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<link rel="icon" href="logo.webp">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <div class="wrap nav">
-    <div class="brand"><div class="logo">LM</div><div>لوكاس ماركت برو</div></div>
-    <nav>
-      <a href="#features">الأقسام</a>
-      <a href="#how">طريقة التشغيل</a>
-      <a href="#contact">تواصل</a>
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="index.html" aria-label="دليل استخدام LOKA’S MarketPro"><img src="logo.webp" alt="LOKA’S MarketPro — شركة Haggag للبرمجيات" width="200" height="67"></a>
+    <nav class="topnav">
+      <a href="index.html">الرئيسية</a>
+      <a href="index.html#sections">الأقسام</a>
+      <a href="LOKAS-MarketPro-User-Guide-0.58.3.pdf" download>تحميل الدليل PDF</a>
+      <a class="hide-sm" href="index.html#contact">تواصل</a>
     </nav>
   </div>
 </header>
-
-<div class="hero">
-  <div class="wrap">
-    <h1>برنامج إدارة <span>المحلات والسوبر ماركت</span></h1>
-    <p>لوكاس ماركت برو من شركة حجاج للبرمجيات: كاشير، ومخزون، ومشتريات، وحسابات العملاء والموردين، وتقارير، ونسخ احتياطي. كله في مكان واحد، وبيشتغل من غير إنترنت.</p>
-    <div class="cta">
-      <a class="btn primary" href="#contact">اطلب نسخة تجريبية</a>
-      <a class="btn ghost" href="#features">شوف الأقسام</a>
-    </div>
+<div class="wrap wide"><nav class="chips" aria-label="أقسام الدليل"><a href="start.html">1 البداية</a><a href="cashier.html">2 الكاشير</a><a href="shifts.html">3 الورديات</a><a href="accounts.html">4 الحسابات</a><a href="products.html">5 المنتجات</a><a href="purchases.html">6 المشتريات</a><a href="expenses.html">7 المصروفات</a><a href="sales.html">8 سجل المبيعات</a><a href="returns.html">9 المرتجعات</a><a href="reports.html">10 التقارير</a><a href="backup.html">11 النسخ الاحتياطي</a><a href="users.html">12 المستخدمون</a><a href="about.html">13 حول البرنامج</a><a href="shortcuts.html">14 الاختصارات</a></nav></div><main><section class="hero"><div class="wrap wide"><p class="kicker">دليل الاستخدام — الإصدار 0.58.3</p><h1>كل حاجة في <span class="hl">LOKA’S MarketPro</span> مشروحة بالصور من جوه البرنامج</h1><p>دليل الاستخدام كامل على الموقع: الكاشير، الورديات والخزينة، حسابات العملاء والموردين، المنتجات والمخزون، المشتريات، المصروفات، سجل المبيعات، المرتجعات، التقارير والنسخ الاحتياطي، المستخدمون والصلاحيات، وحول البرنامج — بنفس صور الشاشات الحقيقية.</p><div class="cta"><a class="btn primary" href="start.html">ابدأ من القسم الأول</a><a class="btn ghost" href="#video">شاهد الفيديو</a><a class="btn ghost" href="LOKAS-MarketPro-User-Guide-0.58.3.pdf" download>حمّل الدليل PDF</a></div></div></section><section class="wrap wide" id="video"><h2>شاهد البرنامج شغال</h2><p class="lead">جولة عملية جوه LOKA’S MarketPro: الأقسام كلها على اليمين، والكاشير خطوة بخطوة، والمرتجعات والتقارير والنسخ الاحتياطي. المدة 7:44.</p><div class="video"><video controls preload="none" playsinline width="1280" height="720" poster="video-poster.webp"><source src="lokas-marketpro-demo.mp4" type="video/mp4">متصفحك ما بيدعمش تشغيل الفيديو — <a href="lokas-marketpro-demo.mp4">حمّل الفيديو</a>.</video></div></section><section class="wrap wide" id="new"><h2>إيه الجديد في الإصدار 0.58.3؟</h2><ul class="checks"><li>خانة «النقدية الفعلية عند الإغلاق» ما بقتش تظهر في صفحة الورديات قبل فتح وردية، والنقدية الفعلية بتتطلب بس داخل نافذة إغلاق الوردية.</li><li>الفاتورة بقت كاملة: اسم وشعار المحل والكاشير والعميل ومتبقي الأجل وحالة وقيمة المرتجع، والطباعة الافتراضية على ورق كاشير حراري 80 مم مع خيار A4.</li><li>المرتجع الجزئي بعد الخصم بيتحسب بدقة كاملة، وحالة الفاتورة في سجل المبيعات بتوضح «مرتجع جزئي» أو «مرتجعة بالكامل».</li><li>المشتريات فيها مصدر دفع محفوظ «من درج الكاشير / آجل على المورد» وسطر لحظي بالإجمالي والمدفوع والباقي أو الفائض، وسداد باقي الشراء غير المربوط بحساب مورد.</li><li>النسخة الاحتياطية بتحمل صور المنتجات وشعار واسم المحل ببصمة ومصداقية، والعبث بأي صورة يوقف الاستعادة قبل أي تغيير.</li></ul><div class="note"><strong>عن الصور:</strong> كل الصور في الدليل حقيقية من الإصدار 0.58.3، وصورة المحل «لوكا سوبر ماركت» ظاهرة أعلى الشاشات. في نسختك هتظهر بياناتك واسم وصورة محلك.</div></section><section class="wrap wide" id="sections"><h2>أقسام الدليل</h2><p class="lead">14 قسم، كل قسم فيه خطوات الشغل في البرنامج وصورة الشاشة بتاعته.</p><div class="grid"><a class="card" href="start.html"><span class="n">القسم 1</span><h3>البداية وترتيب الشغل اليومي</h3><p>إنشاء حساب المدير، ترتيب الشغل اليومي، والتفعيل.</p></a><a class="card" href="cashier.html"><span class="n">القسم 2</span><h3>الكاشير: البيع خطوة بخطوة</h3><p>مسح الباركود، السلة، الخصم، الدفع، وإتمام البيع.</p></a><a class="card" href="shifts.html"><span class="n">القسم 3</span><h3>الورديات والخزينة</h3><p>فتح وإغلاق الوردية، إيداع وسحب نقدية، وسجل الحركات.</p></a><a class="card" href="accounts.html"><span class="n">القسم 4</span><h3>حسابات العملاء والموردين</h3><p>إضافة عملاء وموردين، الدفعات، كشف الحساب، وأعمار الديون.</p></a><a class="card" href="products.html"><span class="n">القسم 5</span><h3>المنتجات والمخزون وإضافة منتج</h3><p>جدول المنتجات، التسويات، استيراد وتصدير CSV، وإضافة منتج جديد.</p></a><a class="card" href="purchases.html"><span class="n">القسم 6</span><h3>المشتريات والتوريد</h3><p>تسجيل التوريد، متوسط التكلفة، مصدر الدفع، والباقي للمورد.</p></a><a class="card" href="expenses.html"><span class="n">القسم 7</span><h3>المصروفات</h3><p>تسجيل مصروفات المحل اليومية وأثرها على صافي الربح.</p></a><a class="card" href="sales.html"><span class="n">القسم 8</span><h3>سجل المبيعات</h3><p>كل الفواتير في جدول واحد مع الحالة والمرتجعات.</p></a><a class="card" href="returns.html"><span class="n">القسم 9</span><h3>المرتجعات</h3><p>مرتجع جزئي أو كامل من الفاتورة الأصلية بحساب دقيق للاسترداد.</p></a><a class="card" href="reports.html"><span class="n">القسم 10</span><h3>التقارير والتصدير</h3><p>تقارير الفترة واليوم، الطباعة وPDF، وتصدير CSV.</p></a><a class="card" href="backup.html"><span class="n">القسم 11</span><h3>النسخ الاحتياطي والاستعادة وإعادة ضبط المصنع</h3><p>النسخة الاحتياطية بالصور والشعار، الاستعادة، وإعادة ضبط المصنع.</p></a><a class="card" href="users.html"><span class="n">القسم 12</span><h3>المستخدمون والصلاحيات</h3><p>حسابات العاملين، الصلاحيات، وسجل الاعتمادات المالية.</p></a><a class="card" href="about.html"><span class="n">القسم 13</span><h3>حول البرنامج: اسم وصورة المحل والطباعة</h3><p>الإصدار والتفعيل، اسم وصورة المحل، ومقاس ورق الطباعة.</p></a><a class="card" href="shortcuts.html"><span class="n">القسم 14</span><h3>اختصارات لوحة المفاتيح وأسئلة شائعة</h3><p>اختصارات لوحة المفاتيح وأسئلة شائعة.</p></a></div></section><section class="wrap wide" id="daily"><h2>ترتيب الشغل اليومي</h2><p class="lead">الترتيب اللي الدليل بينصح بيه من أول فتح الوردية لحد إغلاقها.</p><ol class="steps"><li>افتح وردية من صفحة «الورديات والخزينة» واكتب اسم الكاشير ورصيد بداية الوردية (العهدة).</li><li>بيع من صفحة «الكاشير» بالباركود أو البحث، واعمل المرتجعات من «المرتجعات» عند الحاجة.</li><li>سجل التوريدات في «المشتريات» والمصروفات اليومية في «المصروفات» أول بأول.</li><li>تابع حسابات العملاء والموردين وحصّل أو سدد الدفعات من صفحة الحسابات.</li><li>في نهاية اليوم راجع «التقارير والنسخ الاحتياطي»، واعمل نسخة احتياطية، وبعدين اقفل الوردية واكتب النقدية الفعلية في نافذة الإغلاق.</li></ol><p><a class="btn ghost" href="start.html">تفاصيل القسم الأول</a></p></section><section class="wrap wide"><div class="download"><p><strong>نسخة PDF من الدليل</strong><br>نفس المحتوى كملف جاهز للطباعة أو للمشاركة مع فريق المحل.</p><a class="btn primary" href="LOKAS-MarketPro-User-Guide-0.58.3.pdf" download>تحميل الدليل PDF</a></div></section><section class="wrap wide" id="contact"><h2>تواصل</h2><p>للدعم الفني، أو طلب نسخة تجريبية، أو تفعيل النسخة، كلّم شركة Haggag للبرمجيات.</p><p>واتساب واتصال: <a href="https://wa.me/201016053874">+20 101 605 3874</a><br>إيميل: <a href="mailto:haggag.gts@gmail.com">haggag.gts@gmail.com</a></p></section></main><footer>
+  <div class="wrap wide">
+    <p><strong>LOKA’S MarketPro</strong> — الإصدار 0.58.3 · دليل الاستخدام</p>
+    <p>شركة Haggag للبرمجيات · واتساب واتصال: <a href="https://wa.me/201016053874">+20 101 605 3874</a> · <a href="mailto:haggag.gts@gmail.com">haggag.gts@gmail.com</a></p>
+    <p>© 2026 جميع الحقوق محفوظة لشركة Haggag للبرمجيات.</p>
   </div>
-</div>
-
-<section id="features">
-  <div class="wrap">
-    <h2>الأقسام</h2>
-    <p class="sub">كل قسم متصمم لحاجة بتحصل في المحل كل يوم.</p>
-    <div class="grid">
-      <div class="card"><h3>الكاشير</h3><p>مسح الباركود، خصم بالجنيه أو بالنسبة، تعليق الفاتورة، وإتمام البيع.</p></div>
-      <div class="card"><h3>الورديات والخزينة</h3><p>فتح وردية برصيد البداية، إيداع وسحب نقدية، وإغلاق الوردية مع حساب الفرق.</p></div>
-      <div class="card"><h3>العملاء والموردين</h3><p>بيع آجل، تسجيل الدفعات، كشف حساب، وأعمار الديون.</p></div>
-      <div class="card"><h3>المنتجات والمخزون</h3><p>إضافة منتج بالباركود، تعديل الأسعار، جرد وتسوية كمية، واستيراد من إكسيل.</p></div>
-      <div class="card"><h3>المشتريات</h3><p>توريد بضاعة، تحديث التكلفة، والمستحق للمورد، ومرتجع المشتريات.</p></div>
-      <div class="card"><h3>المصروفات</h3><p>تسجيل مصاريف المحل اليومية، وتأثيرها على صافي الربح في التقارير.</p></div>
-      <div class="card"><h3>سجل المبيعات والمرتجعات</h3><p>مراجعة أي فاتورة، إعادة طباعة الإيصال، وإلغاء أو مرتجع كامل.</p></div>
-      <div class="card"><h3>التقارير والنسخ الاحتياطي</h3><p>إجمالي المبيعات والخصومات وصافي الربح، تصدير إكسيل وPDF، ونسخة احتياطية.</p></div>
-      <div class="card"><h3>المستخدمون والصلاحيات</h3><p>كل مستخدم يشوف ويعدّل على قد دوره، مع سجل للموافقات المالية.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="how">
-  <div class="wrap">
-    <h2>طريقة التشغيل</h2>
-    <p class="sub">البرنامج بيشتغل على جهاز الكاشير، وبيتفعّل بمفتاح، وبيشتغل حتى لو الإنترنت قطع.</p>
-    <div class="steps">
-      <div class="step"><b>1</b><p>بنثبّت البرنامج على جهاز المحل.</p></div>
-      <div class="step"><b>2</b><p>بنفعّل النسخة، والبرنامج بيكمل شغل حتى لو النت فصل.</p></div>
-      <div class="step"><b>3</b><p>بنظبط المنتجات والمستخدمين، ونبدأ البيع من أول يوم.</p></div>
-      <div class="step"><b>4</b><p>نسخة احتياطية بانتظام، ودعم على الرقم اللي في صفحة التواصل.</p></div>
-    </div>
-    <div class="note">النسخة التجريبية والتحميل بيتظبطوا على الرقم اللي تحت. لو عندك استفسار عن التفعيل أو الترحيل من نظام قديم، ابعتلنا.</div>
-  </div>
-</section>
-
-<section id="contact">
-  <div class="wrap">
-    <h2>تواصل</h2>
-    <p class="sub">شركة حجاج للبرمجيات.</p>
-    <p style="color:var(--muted);font-size:17px">
-      واتساب: <a href="https://wa.me/201016053874" style="color:var(--amber);text-decoration:none;direction:ltr;display:inline-block">+20 101 605 3874</a>
-      &nbsp;·&nbsp;
-      إيميل: <a href="mailto:haggag.gts@gmail.com" style="color:var(--amber);text-decoration:none">haggag.gts@gmail.com</a>
-    </p>
-    <div class="cta" style="margin-top:26px">
-      <a class="btn primary" href="https://wa.me/201016053874">كلّمنا على واتساب</a>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">© 2026 شركة حجاج للبرمجيات · لوكاس ماركت برو</div>
 </footer>
 </body>
 </html>
